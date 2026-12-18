@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>Ndeye Maguette Diop — Développeuse informatique | Développeuse web</title>
-<meta name="description" content="Portfolio de Ndeye Maguette Diop, développeuse informatique à Casablanca : applications web et logicielles avec Laravel, React, Spring Boot et MySQL. Projets : Maty's Grey House, PsyConnect, Magical Hand."/>
+<meta name="description" content="Portfolio de Ndeye Maguette Diop, développeuse informatique à Casablanca : applications web et logicielles avec Laravel, React, Spring Boot et MySQL, et testeuse logicielle (QA) en stage chez BOA Services International. Projets : Maty's Grey House, PsyConnect, Magical Hand."/>
 <meta name="author" content="Ndeye Maguette Diop"/>
 <meta name="theme-color" content="#1A1612"/>
 <link rel="canonical" href="https://portfoliomaguette.vercel.app/"/>
@@ -124,7 +124,7 @@ nav.site-nav.scrolled{background:rgba(247,243,236,.93);backdrop-filter:blur(14px
 .mobile-menu-foot a{color:var(--ink);text-underline-offset:3px}
 .mobile-menu.open ol li{animation:fadeUp .5s var(--ease) both}
 .mobile-menu.open ol li:nth-child(2){animation-delay:.04s}.mobile-menu.open ol li:nth-child(3){animation-delay:.08s}
-.mobile-menu.open ol li:nth-child(4){animation-delay:.12s}.mobile-menu.open ol li:nth-child(5){animation-delay:.16s}.mobile-menu.open ol li:nth-child(6){animation-delay:.2s}
+.mobile-menu.open ol li:nth-child(4){animation-delay:.12s}.mobile-menu.open ol li:nth-child(5){animation-delay:.16s}.mobile-menu.open ol li:nth-child(6){animation-delay:.2s}.mobile-menu.open ol li:nth-child(7){animation-delay:.24s}
 body.menu-open{overflow:hidden}
 body.menu-open nav.site-nav{background:var(--cream);border-color:var(--border)}
 
@@ -279,6 +279,25 @@ section{padding:clamp(5rem,10vw,8rem) var(--pad-x)}
 .qa-list.muted li{color:rgba(250,248,244,.6)}
 .qa-list.muted li::before{width:6px;height:6px;border:1.5px solid rgba(212,175,106,.6);border-radius:50%;transform:none}
 .qa-note{font-size:.8rem;color:rgba(250,248,244,.5);margin-top:2rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.08);line-height:1.65;font-style:italic}
+
+/* ── EXPERIENCE ── */
+#experience{background:var(--warm)}
+.exp-card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4rem);background:var(--paper);border:1px solid var(--border);padding:clamp(1.5rem,4vw,3rem);transition:box-shadow .5s ease}
+.exp-card:hover{box-shadow:0 22px 50px rgba(26,22,18,.08)}
+.exp-status{display:inline-flex;align-items:center;gap:7px;background:var(--ink);color:var(--cream);font-size:.66rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;margin-bottom:1.25rem}
+.exp-role{font-family:var(--ff-display);font-size:clamp(1.7rem,2.6vw,2.15rem);font-weight:700;letter-spacing:-.02em;line-height:1.1;margin-bottom:.4rem}
+.exp-company{font-size:.9rem;color:var(--gold-deep);font-weight:500;letter-spacing:.03em;margin-bottom:1.5rem}
+.exp-meta{border-top:1px solid var(--border)}
+.exp-meta>div{display:grid;grid-template-columns:6rem 1fr;gap:.75rem;padding:.65rem 0;border-bottom:1px solid var(--border);font-size:.9rem}
+.exp-meta dt{font-size:.68rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-light);padding-top:.15rem}
+.exp-theme{font-family:var(--ff-serif);font-size:1.25rem;font-style:italic;color:var(--ink-mid);line-height:1.55;border-left:2px solid var(--gold);padding-left:1.25rem;margin-bottom:1.5rem}
+.exp-missions{margin-bottom:1.5rem}
+.exp-missions.fp-points{grid-template-columns:1fr}
+.exp-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.exp-tools-label{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-light);margin:.4rem .4rem 0 0;width:100%}
+.t-learn{border-style:dashed}
+@media(max-width:900px){.exp-card{grid-template-columns:1fr}}
+@media(max-width:600px){.exp-meta>div{grid-template-columns:1fr;gap:.2rem}}
 
 /* ── PROJECTS ── */
 #projects{background:var(--paper)}
@@ -597,6 +616,7 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
   <ul class="nav-links">
     <li><a href="#hero" data-nav="hero">Accueil</a></li>
     <li><a href="#about" data-nav="about">À propos</a></li>
+    <li><a href="#experience" data-nav="experience">Expérience</a></li>
     <li><a href="#projects" data-nav="projects">Projets</a></li>
     <li><a href="#skills" data-nav="skills">Compétences</a></li>
     <li><a href="#education" data-nav="education">Formation</a></li>
@@ -612,10 +632,11 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
   <ol>
     <li><a href="#hero"><span>01</span>Accueil</a></li>
     <li><a href="#about"><span>02</span>À propos</a></li>
-    <li><a href="#projects"><span>03</span>Projets</a></li>
-    <li><a href="#skills"><span>04</span>Compétences</a></li>
-    <li><a href="#education"><span>05</span>Formation</a></li>
-    <li><a href="#contact"><span>06</span>Contact</a></li>
+    <li><a href="#experience"><span>03</span>Expérience</a></li>
+    <li><a href="#projects"><span>04</span>Projets</a></li>
+    <li><a href="#skills"><span>05</span>Compétences</a></li>
+    <li><a href="#education"><span>06</span>Formation</a></li>
+    <li><a href="#contact"><span>07</span>Contact</a></li>
   </ol>
   <div class="mobile-menu-foot">
     <a href="mailto:diopmaguette1978@gmail.com">diopmaguette1978@gmail.com</a>
@@ -637,18 +658,18 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
     <p class="hero-name">Ndeye Maguette <em>Diop</em></p>
     <div class="hero-meta">
       <span class="hero-dot" aria-hidden="true"></span>
-      <span>Développeuse informatique | Développeuse web</span>
+      <span>Développeuse web | Testeuse logicielle (QA)</span>
     </div>
     <h1 class="hero-title" id="hero-title">
       <span class="line"><span class="word">Je construis</span></span>
       <span class="line"><span class="word">le&nbsp;web,</span></span>
       <span class="line"><span class="word">avec soin.</span></span>
     </h1>
-    <p class="hero-sub">Je conçois des applications web et logicielles <strong>utiles et fiables</strong>, de la base de données à l'interface. Je m'intéresse aussi à la qualité logicielle et développe progressivement mes compétences en <strong>QA &amp; Software Testing</strong>.</p>
+    <p class="hero-sub">Je conçois des applications web et logicielles <strong>utiles et fiables</strong>, de la base de données à l'interface. Actuellement en stage de <strong>testeuse logiciel chez BOA Services International</strong>, je contribue à l'industrialisation des tests d'API REST.</p>
     <div class="hero-actions">
       <a href="#projects" class="btn btn-ink magnetic">Voir mes projets →</a>
       <a href="#contact" class="btn btn-outline">Me contacter</a>
-      <a href="assets/documents/CV_Ndeye_Maguette_Diop.pdf" class="btn btn-outline btn-cv" download="CV_Ndeye_Maguette_Diop.pdf" type="application/pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Télécharger mon CV</a>
+      <a href="assets/documents/CV_Ndeye_Maguette_Diop_ATS-v5.pdf" class="btn btn-outline btn-cv" download="CV_Ndeye_Maguette_Diop_ATS-v5.pdf" type="application/pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Télécharger mon CV</a>
       <span class="hero-social">
         <a class="icon-btn" href="https://github.com/maguette26" target="_blank" rel="noopener" aria-label="GitHub (nouvel onglet)">
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -693,7 +714,7 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
       <div class="about-card">
         <span class="about-initial" aria-hidden="true">N<em>M</em>D</span>
         <p class="about-name">Ndeye Maguette Diop</p>
-        <p class="about-role">Développeuse informatique<br>Développeuse web</p>
+        <p class="about-role">Développeuse web<br>Testeuse logicielle (QA)</p>
         <p class="about-loc">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
           Casablanca, Maroc
@@ -703,7 +724,7 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
           <li class="chip">React</li>
           <li class="chip">Spring Boot</li>
           <li class="chip">MySQL</li>
-          <li class="chip chip-learn">QA · en apprentissage</li>
+          <li class="chip chip-learn">QA · stage en cours</li>
         </ul>
       </div>
     </div>
@@ -713,7 +734,7 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
       <p>Je suis développeuse informatique, formée au <strong>développement web et aux bases de données</strong> à l'Omnia School of Business and Technology de Casablanca. J'aime concevoir des applications complètes : modéliser les données, construire l'API, soigner l'interface.</p>
       <p>Mon parcours a commencé par l'<strong>électronique industrielle</strong> à Dakar, ce qui m'a donné une approche systémique des problèmes, que j'applique aujourd'hui au développement, de la conception des API à l'expérience utilisateur.</p>
       <p>Deux de mes projets freelance sont en ligne : <strong>Maty's Grey House</strong> et <strong>Magical Hand by Mamifa</strong>, que j'ai développés puis mis en ligne. En parallèle, <strong>PsyConnect</strong>, mon projet académique, a évolué tout au long de ma formation Expert IT.</p>
-      <p>Je m'intéresse également à la <strong>qualité logicielle</strong> : je consolide mes bases en tests fonctionnels et en assurance qualité, en complément de mon profil de développeuse.</p>
+      <p>Depuis novembre 2026, je suis en stage chez <strong>BOA Services International</strong> (Direction Usine Logicielle) comme testeuse logiciel : cahiers de test et tests d'API REST. Mon profil de développeuse nourrit cette approche de la qualité ; l'automatisation et l'intégration continue, je les découvre encore.</p>
       <blockquote class="about-quote">« Rigueur, créativité, et passion pour les solutions qui durent. »</blockquote>
     </div>
   </div>
@@ -731,9 +752,52 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
     <li class="pillar rv rv-d2">
       <span class="pillar-num" aria-hidden="true">03</span>
       <h3>QA &amp; Software Testing</h3>
-      <p>Tests fonctionnels, cas de test et tests de régression, en cours d'apprentissage.</p>
+      <p>Cahiers de test et tests d'API REST avec Postman, en stage chez BOA Services International.</p>
     </li>
   </ul>
+</section>
+
+<!-- ── EXPERIENCE ── -->
+<section id="experience" aria-labelledby="experience-title">
+  <div class="wrap">
+    <div class="rv">
+      <div class="s-tag">Expérience</div>
+      <h2 class="s-title" id="experience-title">Expérience <em>professionnelle</em></h2>
+      <p class="s-desc">Mon premier poste en assurance qualité, au sein d'une usine logicielle bancaire.</p>
+    </div>
+    <article class="exp-card rv" aria-labelledby="exp-boa">
+      <div>
+        <span class="exp-status"><span class="fp-live-dot" aria-hidden="true"></span>En cours</span>
+        <h3 class="exp-role" id="exp-boa">Testeuse Logiciel<br>QA Software Tester</h3>
+        <p class="exp-company">BOA Services International · Direction Usine Logicielle</p>
+        <dl class="exp-meta">
+          <div><dt>Type</dt><dd>Stage rémunéré</dd></div>
+          <div><dt>Lieu</dt><dd>Casablanca, Maroc</dd></div>
+          <div><dt>Période</dt><dd>Novembre 2026 – Avril 2027</dd></div>
+          <div><dt>Durée</dt><dd>6 mois</dd></div>
+        </dl>
+      </div>
+      <div>
+        <p class="exp-theme">« Contribution à l'industrialisation des pratiques de test logiciel à travers l'automatisation des tests d'API REST »</p>
+        <ul class="fp-points exp-missions" aria-label="Missions">
+          <li>Analyse et conception de cas de tests fonctionnels et techniques</li>
+          <li>Élaboration et mise à jour de cahiers de tests pour des API REST</li>
+          <li>Étude et validation d'API bancaires à partir de documentations Swagger</li>
+          <li>Préparation et exécution de tests d'API avec Postman</li>
+          <li>Formalisation des scénarios nominaux et des scénarios d'erreur</li>
+          <li>Automatisation progressive des tests d'API REST (en cours)</li>
+          <li>Participation à la mise en place d'une chaîne d'industrialisation des tests (GitLab, Jenkins), en découverte</li>
+          <li>Documentation des pratiques et des résultats de tests</li>
+        </ul>
+        <div class="exp-tools">
+          <p class="exp-tools-label">Utilisés au quotidien</p>
+          <span class="t-badge">Postman</span><span class="t-badge">Swagger</span><span class="t-badge">API REST</span><span class="t-badge">Jira</span><span class="t-badge">Confluence</span>
+          <p class="exp-tools-label">En initiation</p>
+          <span class="t-badge t-learn">Selenium</span><span class="t-badge t-learn">GitLab</span><span class="t-badge t-learn">Jenkins</span><span class="t-badge t-learn">SonarQube</span>
+        </div>
+      </div>
+    </article>
+  </div>
 </section>
 
 <!-- ── PROJECTS ── -->
@@ -1049,7 +1113,7 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
           QA &amp; Software Testing
           <span class="skill-cat-learn">En apprentissage</span>
         </h3>
-        <p class="qa-intro">En complément du développement, je construis mes bases en assurance qualité. Voici ce que je pratique aujourd'hui, à mon niveau, et ce que j'étudie.</p>
+        <p class="qa-intro">Mon profil de développeuse m'a menée vers l'assurance qualité. Voici ce que je pratique en stage et ce que j'apprends encore.</p>
         <div class="qa-groups">
           <div>
             <p class="qa-group-label"><i aria-hidden="true"></i>Je pratique</p>
@@ -1057,7 +1121,7 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
               <li>Tests fonctionnels des parcours de mes applications</li>
               <li>Rédaction de cas de test et de scénarios positifs et négatifs</li>
               <li>Tests de régression après une modification</li>
-              <li>Tests d'API avec Postman</li>
+              <li>Tests d'API REST avec Postman, à partir de documentations Swagger</li><li>Cahiers de test sous Jira, documentation sur Confluence</li>
             </ul>
           </div>
           <div>
@@ -1065,11 +1129,11 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
             <ul class="qa-list muted">
               <li>Niveaux de test : intégration, système, acceptation</li>
               <li>Documentation des anomalies : sévérité et priorité</li>
-              <li>Notions de Jira pour le suivi des tickets</li>
+              <li>Automatisation des tests d'API REST et intégration continue (notions : Selenium, GitLab, Jenkins, SonarQube)</li>
             </ul>
           </div>
         </div>
-        <p class="qa-note">Compétences en cours d'acquisition, à titre personnel — pas encore d'expérience professionnelle en QA.</p>
+        <p class="qa-note">Compétences en cours de consolidation pendant mon stage ; l'automatisation et la CI/CD restent au stade de l'initiation.</p>
       </div>
     </div>
   </div>
@@ -1127,8 +1191,8 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
           <div class="lang-track" aria-hidden="true"><div class="lang-fill" style="--w:1"></div></div>
         </div>
         <div class="lang-item">
-          <div class="lang-row"><span class="lang-name">Anglais</span><span class="lang-lvl">A2 — Débutant fonctionnel</span></div>
-          <div class="lang-track" aria-hidden="true"><div class="lang-fill" style="--w:.3"></div></div>
+          <div class="lang-row"><span class="lang-name">Anglais</span><span class="lang-lvl">Intermédiaire · anglais technique</span></div>
+          <div class="lang-track" aria-hidden="true"><div class="lang-fill" style="--w:.55"></div></div>
         </div>
         <div class="open-box">
           <p>Ouverte aux opportunités — emploi, stage, alternance ou freelance. Curieuse, rigoureuse, et toujours prête à apprendre dans un nouvel environnement.</p>
@@ -1169,7 +1233,7 @@ footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:
           </a>
         </li>
         <li>
-          <a href="assets/documents/CV_Ndeye_Maguette_Diop.pdf" class="c-link" download="CV_Ndeye_Maguette_Diop.pdf" type="application/pdf">
+          <a href="assets/documents/CV_Ndeye_Maguette_Diop_ATS-v5.pdf" class="c-link" download="CV_Ndeye_Maguette_Diop_ATS-v5.pdf" type="application/pdf">
             <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D4AF6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M12 11v6M9 14l3 3 3-3"/></svg></span>
             <span class="c-text"><span class="c-label">CV</span><span class="c-val" style="display:block">Télécharger mon CV (PDF)</span></span>
             <span class="c-arrow" aria-hidden="true">↓</span>
@@ -1279,7 +1343,7 @@ if(finePointer&&!reduce){
     ring.style.transform='translate('+rx+'px,'+ry+'px) translate(-50%,-50%)';
     requestAnimationFrame(loop);
   })();
-  document.querySelectorAll('a,button,.pj-card,.fl-card,.ac-card,.about-card').forEach(function(el){
+  document.querySelectorAll('a,button,.pj-card,.fl-card,.ac-card,.about-card,.exp-card').forEach(function(el){
     el.addEventListener('mouseenter',function(){document.body.classList.add('cur-hover')});
     el.addEventListener('mouseleave',function(){document.body.classList.remove('cur-hover')});
   });
